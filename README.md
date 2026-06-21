@@ -1,16 +1,88 @@
-# React + Vite
+# 🌞 Lightkeeper
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Lightkeeper is a fantasy survival game built with Phaser 4 and React for the June Solstice Game Jam.
 
-Currently, two official plugins are available:
+The world is slowly being consumed by darkness. As the Lightkeeper, your mission is to collect magical light orbs, maintain your energy, and survive against shadow creatures that emerge from the darkness.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🎮 Gameplay
 
-## React Compiler
+* Control the Lightkeeper using Arrow Keys.
+* Collect light orbs to gain energy and reduce darkness.
+* Avoid shadow enemies that chase you.
+* Survive as darkness spreads across the world.
+* Reach a high score and unlock achievements.
+* Face a powerful boss when darkness becomes overwhelming.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+* Dynamic darkness system
+* Health and energy management
+* Enemy AI chasing system
+* Boss encounters
+* Particle effects
+* Achievement notifications
+* Start menu
+* Game over screen
+* Fantasy-themed environment
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Built With
+
+* React
+* Vite
+* Phaser 4
+* JavaScript
+
+## 🎯 Challenge Theme
+
+The game is inspired by the June Solstice theme of Light vs Darkness.
+
+As the solstice marks the peak of sunlight before darkness gradually returns, players must fight against an ever-growing darkness and preserve the remaining light in the world.
+
+## 🎮 Controls
+
+| Key | Action     |
+| --- | ---------- |
+| ↑   | Move Up    |
+| ↓   | Move Down  |
+| ←   | Move Left  |
+| →   | Move Right |
+
+## 🚀 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ekramzafar/lightkeeper.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run locally:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## 📸 Screenshots
+
+Add gameplay screenshots here.
+
+## 🌐 Live Demo
+
+Add your deployed link here after deployment.
+
+## 👨‍💻 Author
+
+Ekram Zafar
+
+GitHub: https://github.com/ekramzafar
